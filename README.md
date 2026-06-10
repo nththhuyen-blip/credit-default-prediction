@@ -7,7 +7,7 @@ A machine learning project that predicts customer credit default risk using Pyth
 Python, Pandas, Seaborn, Scikit-learn
 
 # Features
-Data Analysis
-Data Visualization
-Model Training
-Prediction & Evaluation
+Data Analysis,
+Data Visualization,
+Model Training,
+Prediction & Evaluation.
